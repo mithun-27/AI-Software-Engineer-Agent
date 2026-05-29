@@ -43,3 +43,6 @@ runs/
 .vscode/
 *.swp
 *.swo
+
+# CLI token cache
+.cli_token
